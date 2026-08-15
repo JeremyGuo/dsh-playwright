@@ -1,0 +1,12 @@
+- insert:
+    - id: dsh-playwright
+      name: 'dsh-playwright'
+      config:
+        viewportWidth: 1280
+        viewportHeight: 800
+        navigationTimeoutMs: 30000
+        actionSettleMs: 500
+        screencastQuality: 60
+        maxSnapshotChars: 24000
+        maxSnapshotElements: 120
+        allowPrivateHosts: false
